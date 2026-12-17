@@ -13,7 +13,7 @@ I'm currently based in **Berlin, Germany** (available from **January 2027**) and
 **Testing:** Manual Testing · Test Planning · Test Case Design · Functional · Regression · Smoke · System Integration (SIT) · Release Testing · Defect Management · Localisation Testing  
 **Automation:** Selenium WebDriver 4 · Java · TestNG · Cucumber (BDD / Gherkin) · Page Object Model (POM) · Maven · Extent Reports  
 **API & Data:** Postman · REST APIs · SQL · MySQL  
-**CI/CD & Tools:** Jenkins · GitHub Actions (learning) · GitHub · SVN · Jira · Confluence  
+**CI/CD & Tools:** Jenkins · GitHub Actions · GitHub · SVN · Jira · Confluence  
 **Cloud & Other:** AWS (testing cloud-hosted applications) · Python (Infosys Certified Python Associate) · Tricentis Automation Specialist – Level 2  
 **Currently learning:** Playwright · TypeScript · GraphQL · ISTQB CTFL · German (A1 → A2)
 
